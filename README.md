@@ -2,7 +2,7 @@
 
 I’m a computational researcher. Much of my past work focused on the sequence–structure–function relationships of intrinsically disordered proteins (IDPs), though my interests extend more broadly across computational biology, biophysics or bioinformatics.
 
-The selected publications below reflect some of my work. The underlying code is provided in the publication and in this GitHub. 
+The selected publications below reflect some of my work. The underlying computational frameworks and code i developed are provided in the publications and in this GitHub. 
 
 I’m eager to continue exploring research questions in these fields.  
 
