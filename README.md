@@ -1,10 +1,10 @@
 # Hello, I'm Hossain Shadman.
 
-I’m a computational researcher with experience working in interdisciplinary projects (computational biology, biophysics, machine learning).  
+I’m a computational researcher. Much of my past work focused on the sequence–structure–function relationships of intrinsically disordered proteins (IDPs), though my interests extend more broadly across computational biology, biophysics or bioinformatics.
 
-Much of my past work focused on the sequence–structure–function relationships of intrinsically disordered proteins (IDPs), though my interests extend more broadly across computational biology and bioinformatics.
+The selected publications below reflect some of my work. The underlying code is provided in the publication and in this GitHub. 
 
-The selected publications below reflect some of my computational work. I’m eager to continue exploring research questions in these fields.  
+I’m eager to continue exploring research questions in these fields.  
 
 ---
 
